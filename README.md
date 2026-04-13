@@ -1,0 +1,2 @@
+# DIM0517_2026_Q1
+Repositório para a prova de DIM0517 -  GERÊNCIA DE CONFIGURAÇÃO E MUDANÇAS  - T01
